@@ -1,0 +1,19 @@
+{
+  "name": "flow-state",
+  "description": "Bootstrap a Flow State architecture model from a codebase: derive levels, components, connections, and ordered end-to-end flows, then seed them over the Flow State MCP server. Bundles the flow-state-bootstrap skill and the MCP server connection.",
+  "version": "0.1.0",
+  "author": {
+    "name": "Oliver Regan",
+    "url": "https://github.com/OliverRegan"
+  },
+  "homepage": "https://github.com/OliverRegan/flow-state-ai",
+  "repository": "https://github.com/OliverRegan/flow-state-ai",
+  "keywords": [
+    "flow-state",
+    "architecture",
+    "diagram",
+    "mcp",
+    "c4",
+    "skills"
+  ]
+}

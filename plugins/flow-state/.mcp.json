@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "flow-state": {
+      "type": "sse",
+      "url": "${FLOW_STATE_MCP_URL:-http://localhost:8080/mcp/sse}",
+      "headers": {
+        "Authorization": "Bearer ${FLOW_STATE_MCP_TOKEN}"
+      }
+    }
+  }
+}
